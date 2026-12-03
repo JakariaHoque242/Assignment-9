@@ -6,8 +6,8 @@
 - **Admin Password:** `Admin@1234`
 - **Tutor Email & Password (for quick testing):** `tutor@mentorlagbe.com` / `Tutor@1234`
 - **Student Email & Password (for quick testing):** `student@mentorlagbe.com` / `Student@1234`
-- **Live Site Link:** `https://mentorlagbe-client.vercel.app` *(Replace with your actual Vercel Live URL after deploying)*
-- **Live Server API Link:** `https://mentorlagbe-server.vercel.app` *(Replace with your actual Vercel Server URL after deploying)*
+- **Live Site Link:** https://mentorlagbe-client-phi-two.vercel.app
+- **Live Server API Link:** https://mentorlagbe-server-sigma.vercel.app
 - **GitHub Repository (Server):** https://github.com/JakariaHoque242/mentorlagbe-server
 - **GitHub Repository (Client):** https://github.com/JakariaHoque242/mentorlagbe-client
 
